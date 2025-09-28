@@ -1,0 +1,75 @@
+[gd_scene load_steps=3 format=3 uid="uid://ljjig4swjybi"]
+
+[ext_resource type="Script" uid="uid://botc36prixw06" path="res://control_2.gd" id="1_wjcwb"]
+[ext_resource type="VideoStream" uid="uid://civqu867fbhhj" path="res://gosh_on_fire_89ce77c4.ogv" id="2_k5mnh"]
+
+[node name="GoshSacrifice" type="Node2D"]
+
+[node name="Control" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Control2" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_wjcwb")
+
+[node name="Label" type="Label" parent="Control2"]
+layout_mode = 0
+offset_right = 1149.0
+offset_bottom = 644.0
+text = "And Thus the World Was Saved from the EVIL Gosh.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+*Characters in this game have no realtion to any real world people or events."
+
+[node name="Button" type="Button" parent="Control2"]
+layout_mode = 0
+offset_right = 8.0
+offset_bottom = 8.0
+
+[node name="VideoStreamPlayer" type="VideoStreamPlayer" parent="Control2"]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 4.3970003
+anchor_top = 4.4100003
+anchor_right = 22.157001
+anchor_bottom = 14.540001
+offset_left = -124.88002
+offset_top = -86.40001
+offset_right = 1084.72
+offset_bottom = 588.39996
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.4869667, 0.4142275)
+stream = ExtResource("2_k5mnh")
+autoplay = true
+loop = true
+
+[node name="TileMapLayer" type="TileMapLayer" parent="."]
+
+[connection signal="pressed" from="Control2/Button" to="Control2" method="_on_button_pressed"]
